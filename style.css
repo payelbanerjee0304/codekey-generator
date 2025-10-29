@@ -1,0 +1,13 @@
+body {
+  background-color: #000;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20rem;
+  color: #fff;
+}
+th,
+td {
+  padding: 20px;
+}
